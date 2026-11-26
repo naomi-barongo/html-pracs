@@ -1,0 +1,389 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #081b29;
+    color: white;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #05131f;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: white;
+}
+
+.logo span {
+    color: #00abf0;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00abf0;
+}
+
+/* Home Section */
+.home {
+    min-height: 90vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #00abf0;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: #00abf0;
+}
+
+.home-content h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    line-height: 1.8;
+    color: #d1dbe2;
+}
+
+.home-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00abf0;
+    color: #081b29;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #00abf0;
+    border: 2px solid #00abf0;
+}
+
+.btn-outline:hover {
+    background-color: #00abf0;
+    color: #081b29;
+}
+
+/* Profile Image Placeholder */
+.home-image {
+    width: 280px;
+    height: 280px;
+    border: 5px solid #00abf0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 30px #00abf0;
+    flex-shrink: 0;
+}
+
+.profile-placeholder {
+    width: 250px;
+    height: 250px;
+    background: #112e42;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-placeholder span {
+    color: #00abf0;
+    font-size: 75px;
+    font-weight: bold;
+}
+
+/* General Sections */
+.section {
+    padding: 80px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #00abf0;
+}
+
+/* About Section */
+.about {
+    background-color: #0a2233;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content h3 {
+    color: #00abf0;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    line-height: 2;
+    color: #d1dbe2;
+}
+
+/* Education Section */
+.education-box {
+    max-width: 700px;
+    margin: auto;
+}
+
+.education-item {
+    background-color: #112e42;
+    padding: 30px;
+    border-left: 5px solid #00abf0;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.education-item h3 {
+    color: #00abf0;
+    margin-bottom: 10px;
+}
+
+.education-item h4 {
+    margin-bottom: 10px;
+}
+
+/* Skills Section */
+.skills {
+    background-color: #0a2233;
+}
+
+.section-intro {
+    text-align: center;
+    color: #d1dbe2;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-box {
+    background-color: #112e42;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 4px solid #00abf0;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+}
+
+.skill-box h3 {
+    color: #00abf0;
+    margin-bottom: 15px;
+}
+
+.skill-box p {
+    color: #d1dbe2;
+    line-height: 1.6;
+}
+
+/* Projects Section */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-box {
+    background-color: #112e42;
+    padding: 30px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    border-top: 4px solid #00abf0;
+}
+
+.project-box:hover {
+    transform: translateY(-8px);
+}
+
+.project-box h3 {
+    color: #00abf0;
+    margin-bottom: 15px;
+}
+
+.project-box p {
+    color: #d1dbe2;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.project-box span {
+    color: #00abf0;
+    font-size: 14px;
+}
+
+/* Contact Section */
+.contact {
+    background-color: #0a2233;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    background-color: #112e42;
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 2.5;
+}
+
+.contact-box strong {
+    color: #00abf0;
+}
+
+.contact-box a {
+    color: white;
+    text-decoration: none;
+}
+
+.contact-box a:hover {
+    color: #00abf0;
+}
+
+/* Footer */
+footer {
+    background-color: #05131f;
+    text-align: center;
+    padding: 25px;
+    color: #d1dbe2;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    .home-image {
+        width: 220px;
+        height: 220px;
+    }
+
+    .profile-placeholder {
+        width: 190px;
+        height: 190px;
+    }
+
+    .profile-placeholder span {
+        font-size: 55px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+}

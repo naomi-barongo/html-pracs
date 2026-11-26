@@ -1,0 +1,674 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Naomi Barongo | Personal Portfolio</title>
+
+    <style>
+
+        /* GENERAL STYLING */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #081b29;
+            color: white;
+        }
+
+        /* NAVIGATION BAR */
+        header {
+            background-color: #05131f;
+            padding: 20px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            color: white;
+        }
+
+        .logo span {
+            color: #00abf0;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00abf0;
+        }
+
+        /* HOME SECTION */
+        .home {
+            min-height: 90vh;
+            padding: 80px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .home-content {
+            max-width: 650px;
+        }
+
+        .welcome {
+            color: #00abf0;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .home-content h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .home-content h1 span {
+            color: #00abf0;
+        }
+
+        .home-content h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .home-content p {
+            line-height: 1.8;
+            color: #d1dbe2;
+        }
+
+        .home-buttons {
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #00abf0;
+            color: #081b29;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-right: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: white;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #00abf0;
+            border: 2px solid #00abf0;
+        }
+
+        .btn-outline:hover {
+            background-color: #00abf0;
+            color: #081b29;
+        }
+
+        /* PROFILE PLACEHOLDER */
+        .home-image {
+            width: 280px;
+            height: 280px;
+            border: 5px solid #00abf0;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 30px #00abf0;
+            flex-shrink: 0;
+        }
+
+        .profile-placeholder {
+            width: 250px;
+            height: 250px;
+            background: #112e42;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-placeholder span {
+            color: #00abf0;
+            font-size: 75px;
+            font-weight: bold;
+        }
+
+        /* GENERAL SECTIONS */
+        .section {
+            padding: 80px 8%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .heading span {
+            color: #00abf0;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            background-color: #0a2233;
+        }
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .about-content h3 {
+            color: #00abf0;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            line-height: 2;
+            color: #d1dbe2;
+        }
+
+        /* EDUCATION SECTION */
+        .education-box {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .education-item {
+            background-color: #112e42;
+            padding: 30px;
+            border-left: 5px solid #00abf0;
+            border-radius: 10px;
+            line-height: 1.8;
+        }
+
+        .education-item h3 {
+            color: #00abf0;
+            margin-bottom: 10px;
+        }
+
+        .education-item h4 {
+            margin-bottom: 10px;
+        }
+
+        /* SKILLS SECTION */
+        .skills {
+            background-color: #0a2233;
+        }
+
+        .section-intro {
+            text-align: center;
+            color: #d1dbe2;
+            margin-bottom: 35px;
+            line-height: 1.7;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-box {
+            background-color: #112e42;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 10px;
+            border-bottom: 4px solid #00abf0;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-8px);
+        }
+
+        .skill-box h3 {
+            color: #00abf0;
+            margin-bottom: 15px;
+        }
+
+        .skill-box p {
+            color: #d1dbe2;
+            line-height: 1.6;
+        }
+
+        /* PROJECTS SECTION */
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .project-box {
+            background-color: #112e42;
+            padding: 30px 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border-top: 4px solid #00abf0;
+        }
+
+        .project-box:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-box h3 {
+            color: #00abf0;
+            margin-bottom: 15px;
+        }
+
+        .project-box p {
+            color: #d1dbe2;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .project-box span {
+            color: #00abf0;
+            font-size: 14px;
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            background-color: #0a2233;
+        }
+
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            background-color: #112e42;
+            padding: 30px;
+            border-radius: 10px;
+            line-height: 2.5;
+        }
+
+        .contact-box strong {
+            color: #00abf0;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-box a:hover {
+            color: #00abf0;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #05131f;
+            text-align: center;
+            padding: 25px;
+            color: #d1dbe2;
+            line-height: 2;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 900px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .skills-container,
+            .projects-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .home-content h1 {
+                font-size: 32px;
+            }
+
+            .home-content h2 {
+                font-size: 20px;
+            }
+
+            .home-image {
+                width: 220px;
+                height: 220px;
+            }
+
+            .profile-placeholder {
+                width: 190px;
+                height: 190px;
+            }
+
+            .profile-placeholder span {
+                font-size: 55px;
+            }
+
+            .skills-container,
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Naomi<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Naomi Barongo</span></h1>
+
+            <h2>Information Technology Student</h2>
+
+            <p>
+                I am an aspiring software developer passionate
+                about technology, programming and creating
+                digital solutions. I enjoy learning new skills
+                and developing projects that solve real-world
+                problems.
+            </p>
+
+            <div class="home-buttons">
+
+                <a href="#about" class="btn">About Me</a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="home-image">
+
+            <div class="profile-placeholder">
+                <span>NB</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+
+            <h3>Who I Am</h3>
+
+            <p>
+                My name is Naomi Barongo. I am an Information
+                Technology student with a strong interest in
+                software development, web design and computer
+                technology.
+
+                I am passionate about learning how technology
+                works and using my knowledge to create useful
+                applications and websites.
+
+                I am continuously improving my programming,
+                communication and problem-solving skills.
+
+                My goal is to become a skilled IT professional
+                and contribute positively to the technology
+                industry.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education section" id="education">
+
+        <h2 class="heading">My <span>Education</span></h2>
+
+        <div class="education-box">
+
+            <div class="education-item">
+
+                <h3>University Education</h3>
+
+                <h4>Mount Kenya University (MKU)</h4>
+
+                <p>Course: Information Technology</p>
+
+                <p>
+                    Currently pursuing my studies and developing
+                    knowledge in computer systems, programming
+                    and information technology.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills section" id="skills">
+
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <p class="section-intro">
+            These are some of the technical skills I am learning
+            and developing.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <h3>HTML</h3>
+                <p>Creating the structure of websites.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>CSS</h3>
+                <p>Designing and styling attractive websites.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Java</h3>
+                <p>Learning object-oriented programming.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>C++</h3>
+                <p>Understanding programming fundamentals.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Microsoft Office</h3>
+                <p>Working with Word, Excel and PowerPoint.</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Problem Solving</h3>
+                <p>Developing logical and analytical skills.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <p class="section-intro">
+            Here are some of the projects I have worked on
+            as I develop my programming skills.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-box">
+
+                <h3>Supermarket Management System</h3>
+
+                <p>
+                    A Java-based project designed to manage
+                    supermarket products and different
+                    product categories.
+                </p>
+
+                <span>Technology: Java</span>
+
+            </div>
+
+            <div class="project-box">
+
+                <h3>School Website</h3>
+
+                <p>
+                    A website designed to introduce a school
+                    to parents and potential students by
+                    displaying school information.
+                </p>
+
+                <span>Technology: HTML and CSS</span>
+
+            </div>
+
+            <div class="project-box">
+
+                <h3>Restaurant Ordering Management System</h3>
+
+                <p>
+                    A proposed system designed to simplify
+                    restaurant ordering and order management.
+                </p>
+
+                <span>Technology: IT Project</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <p class="section-intro">
+            I would love to connect with you.
+            Feel free to reach out using the information below.
+        </p>
+
+        <div class="contact-box">
+
+            <p>
+                <strong>Name:</strong> Naomi Barongo
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:yourname@example.com">
+                    yourname@example.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Location:</strong> Kenya
+            </p>
+
+            <p>
+                <strong>Profession:</strong> IT Student
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Naomi Barongo.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed with HTML and CSS.</p>
+
+    </footer>
+
+</body>
+</html>

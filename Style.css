@@ -1,0 +1,22 @@
+body{
+    background-color: purple;
+}
+h2{
+    color: bisque;
+    font-size: larger;
+    font:small-caption;
+}
+p{ 
+    color: yellowgreen;
+    margin: auto;
+    margin-top: 10%;
+    margin-bottom: 4cm;
+    margin-left: 6%;
+    margin-right: 4cm;
+}
+p{
+    padding-bottom: 3cm;
+    padding-left: 8%;
+    padding-right: 5cm;
+    padding: auto;
+}
